@@ -1,0 +1,14 @@
+[
+  {"task": "fix login bug", "files": ["src/auth.py"]},
+  {"task": "add paging", "files": ["src/api.py"]},
+  {"task": "add an index", "files": ["src/db.py"]},
+  {"task": "write install notes", "files": ["README.md"]},
+  {"task": "rename user field", "files": ["src/api.py", "src/db.py"]},
+  {"task": "document login", "files": ["src/auth.py", "README.md"]},
+  {"task": "add rate limit", "files": ["src/api.py"]},
+  {"task": "hash old tokens", "files": ["src/auth.py"]},
+  {"task": "close idle connections", "files": ["src/db.py"]},
+  {"task": "fix typos", "files": ["README.md"]},
+  {"task": "review open issues", "files": []},
+  {"task": "return clear errors", "files": ["src/api.py"]}
+]
